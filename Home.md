@@ -1,2 +1,2 @@
-- [Self-hosting](self-hosting/)
+- [Self-hosting](https://github.com/Mopsior/room-availability-manager/wiki/Self%E2%80%90hosting)
 - [Translation](translation/)
